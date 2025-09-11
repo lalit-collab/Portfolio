@@ -183,15 +183,14 @@ function App() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12 animate-fade-in-up animation-delay-300">
             <a
-  href="https://mail.google.com/mail/?view=cm&fs=1&to=lalitkumar.insights@gmail.com&su=Regarding%20Your%20Portfolio&body=Hi%20Lalit,"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300"
->
-  <Mail className="w-4 h-4" />
-  Get In Touch
-</a>
-
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=lalitkumar.insights@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300"
+            >
+              <Mail className="w-4 h-4" />
+              Get In Touch
+            </a>
             
             <button className={`flex items-center gap-2 px-6 py-3 rounded-full border-2 transition-all duration-300 hover:shadow-lg transform hover:-translate-y-1 ${darkMode ? 'border-gray-700 hover:bg-gray-800' : 'border-gray-300 hover:bg-white/80'}`}>
               <Download className="w-4 h-4" />
