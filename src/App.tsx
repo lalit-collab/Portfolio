@@ -190,10 +190,17 @@ function App() {
               Get In Touch
             </a>
             
-            <button className={`flex items-center gap-2 px-6 py-3 rounded-full border-2 transition-all duration-300 hover:shadow-lg transform hover:-translate-y-1 ${darkMode ? 'border-gray-700 hover:bg-gray-800' : 'border-gray-300 hover:bg-white/80'}`}>
+            <a
+              href="/Lalit_Resume.pdf"
+              download="Lalit_Resume.pdf"
+              className={`flex items-center gap-2 px-6 py-3 rounded-full border-2 transition-all duration-300 hover:shadow-lg transform hover:-translate-y-1 ${
+                darkMode ? 'border-gray-700 hover:bg-gray-800' : 'border-gray-300 hover:bg-white/80'
+                }`}
+            >
               <Download className="w-4 h-4" />
               Download Resume
-            </button>
+            </a>
+
           </div>
 
           <div className="flex justify-center gap-6 animate-fade-in-up animation-delay-600">
