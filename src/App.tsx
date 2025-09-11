@@ -40,6 +40,7 @@ function App() {
       description: "Role-based access control, secure admin features, JWT authentication. Integrated AI-powered assistant for content generation & summarization.",
       image: "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=800",
       liveUrl: "https://quick-blog-client-eight.vercel.app/", 
+      githubUrl: "https://github.com/lalit-collab/QuickBlog",
       technologies: ["React", "Node.js", "MongoDB", "JWT", "AI Integration", "Tailwind CSS"]
     },
     {
@@ -47,6 +48,7 @@ function App() {
       description: "MERN full-stack app with one-to-one messaging. User search, Socket.IO real-time messaging, typing indicators. JWT-secured, persistent chat storage.",
       image: "https://images.pexels.com/photos/1181673/pexels-photo-1181673.jpeg?auto=compress&cs=tinysrgb&w=800",
       liveUrl: "https://quick-chat-client-beryl.vercel.app/",
+      githubUrl: "https://github.com/lalit-collab/QuickChat",
       technologies: ["React", "Node.js", "Socket.IO", "MongoDB", "Express", "JWT"]
     },
     {
@@ -54,6 +56,7 @@ function App() {
       description: "JWT-secured, role-based access & protected routes. Product filtering, shopping cart, Stripe payment integration. Admin dashboard for products, users, real-time order tracking.",
       image: "https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg?auto=compress&cs=tinysrgb&w=800",
       liveUrl: "https://green-cart-3vuw.vercel.app/",
+      githubUrl: "https://github.com/lalit-collab/GreenCart",
       technologies: ["React", "Node.js", "Stripe", "MongoDB", "Express", "Redux"]
     },
     {
@@ -61,6 +64,7 @@ function App() {
       description: "Seat selection, movie listings, real-time booking confirmations. Admin dashboard for showtimes & bookings. Stripe payments & email notifications. JWT role-based login.",
       image: "https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=800",
       liveUrl: "https://quickshow-client-nu.vercel.app/",
+      githubUrl: "https://github.com/lalit-collab/QuickShow",
       technologies: ["React", "Node.js", "Stripe", "MongoDB", "JWT", "Email API"]
     }
   ];
@@ -347,16 +351,32 @@ function App() {
                       </span>
                     ))}
                   </div>
-                  
-                  <a
-                    href={project.liveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-purple-600 hover:text-purple-700 font-medium transition-colors"
-                  >
-                    Live Demo
-                    <ExternalLink className="w-4 h-4" />
-                  </a>
+
+                  <div className="flex flex-wrap gap-4 mt-4">
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300 font-medium"
+                    >
+                      Live Demo
+                      <ExternalLink className="w-4 h-4" />
+                    </a>
+
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300 font-medium"
+                    >
+                      <Github className="w-4 h-4" />
+                      GitHub
+
+                    </a>
+
+                  </div>
+
+
                 </div>
               </div>
             ))}
