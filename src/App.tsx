@@ -37,9 +37,9 @@ function App() {
   const projects = [
     {
       title: "AI-Enhanced Blogging Platform",
-      description: "Role-based access control, secure admin features, JWT authentication. Integrated AI-powered assistant for content generation & summarization. Responsive interface using React + Tailwind CSS.",
+      description: "Role-based access control, secure admin features, JWT authentication. Integrated AI-powered assistant for content generation & summarization.",
       image: "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=800",
-      liveUrl: "https://quick-blog-client-eight.vercel.app/",
+      liveUrl: "https://quick-blog-client-eight.vercel.app/", 
       technologies: ["React", "Node.js", "MongoDB", "JWT", "AI Integration", "Tailwind CSS"]
     },
     {
@@ -177,16 +177,21 @@ function App() {
             <p className="text-lg mb-8 max-w-2xl mx-auto leading-relaxed">
               VIT Chennai • CGPA: 8.35 • Final Year (2022-2026)
             </p>
+            
           </div>
+            
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12 animate-fade-in-up animation-delay-300">
             <a
-              href="mailto:lalitkumar.insights@gmail.com"
-              className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300"
-            >
-              <Mail className="w-4 h-4" />
-              Get In Touch
-            </a>
+  href="https://mail.google.com/mail/?view=cm&fs=1&to=lalitkumar.insights@gmail.com&su=Regarding%20Your%20Portfolio&body=Hi%20Lalit,"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300"
+>
+  <Mail className="w-4 h-4" />
+  Get In Touch
+</a>
+
             
             <button className={`flex items-center gap-2 px-6 py-3 rounded-full border-2 transition-all duration-300 hover:shadow-lg transform hover:-translate-y-1 ${darkMode ? 'border-gray-700 hover:bg-gray-800' : 'border-gray-300 hover:bg-white/80'}`}>
               <Download className="w-4 h-4" />
@@ -230,7 +235,7 @@ function App() {
               My Journey
             </h2>
             <p className={`text-lg leading-relaxed ${darkMode ? 'text-gray-300' : 'text-gray-700'}`}>
-              "Final-year B.Tech Computer Science student with hands-on experience in full-stack development through academic projects and self-learning. Passionate about software development, problem-solving, and continuous learning, with a strong interest in contributing to impactful technology solutions and collaborating within dynamic teams."
+              Final-year B.Tech Computer Science student with hands-on experience in full-stack development through academic projects and self-learning. Passionate about software development, problem-solving, and continuous learning, with a strong interest in contributing to impactful technology solutions and collaborating within dynamic teams.
             </p>
           </div>
         </div>
@@ -256,13 +261,13 @@ function App() {
                 },
                 {
                   title: "Senior Secondary — Paramount Academy",
-                  period: "2021",
+                  period: "2019-2021",
                   grade: "82%",
                   icon: "📚"
                 },
                 {
                   title: "Secondary — Hellen School",
-                  period: "2019",
+                  period: "2018-2019",
                   grade: "84%",
                   icon: "🏫"
                 }
@@ -345,7 +350,7 @@ function App() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-purple-600 hover:text-purple-700 font-medium transition-colors"
                   >
-                    View Live Project
+                    Live Demo
                     <ExternalLink className="w-4 h-4" />
                   </a>
                 </div>
@@ -594,7 +599,7 @@ function App() {
       {/* Footer */}
       <footer className={`py-8 text-center border-t ${darkMode ? 'border-gray-800' : 'border-gray-200'}`}>
         <p className={`${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
-          © 2024 Lalit Kumar. Built with React & Tailwind CSS.
+          © 2025 Lalit Kumar
         </p>
       </footer>
     </div>
